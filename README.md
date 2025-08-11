@@ -1,7 +1,14 @@
-# Template Landing
+# Editorial Grow - Landing Page
 
-A minimalist landing page designed to optimize interaction with your Social Media.
+A minimalist landing page for Editorial Grow, providing essential links for distributors.
 
-![gndx.github.io/medpet](https://s3.amazonaws.com/gndx.dev/medpet-base.png)
+![Editorial Grow](https://www.editorialgrow.com/site/images/logo.png)
 
-A free Linktree alternative.
+This repository contains the source code for the Editorial Grow landing page. This page serves as a central hub for distributors to access important information and contact channels.
+
+### Features
+
+*   **Atención al Distribuidor**: Quick access to contact support via WhatsApp.
+*   **Condiciones de Pedidos**: Link to the terms and conditions for orders.
+*   **Política de Privacidad**: Link to the privacy policy.
+*   **Eliminación de Datos**: Link to the data deletion instructions page.
